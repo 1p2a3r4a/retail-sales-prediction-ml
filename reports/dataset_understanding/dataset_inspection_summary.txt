@@ -1,0 +1,29 @@
+
+RETAIL SALES PREDICTION
+DATASET UNDERSTANDING REPORT
+
+1. DATASET INFORMATION
+Rows: 9994
+Columns: 21
+
+2. DATA QUALITY
+Missing Values: 0
+Duplicate Rows: 0
+
+3. COLUMN INFORMATION
+Numerical Columns: 6
+Categorical Columns: 15
+
+4. SALES STATISTICS
+Mean: 229.86
+Median: 54.49
+Standard Deviation: 623.25
+Minimum: 0.44
+Maximum: 22638.48
+Skewness: 12.9728
+
+5. SALES DISTRIBUTION
+Right-skewed
+
+6. NEXT PHASE
+Data Preprocessing and Data Cleaning

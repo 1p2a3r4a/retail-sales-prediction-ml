@@ -1,0 +1,12 @@
+RETAIL SALES PREDICTION - MODEL TRAINING SUMMARY
+============================================================
+
+Training records: 7995
+Testing records: 1999
+Cross-validation: 5-fold KFold
+
+        Model  CV_R2_Mean  CV_R2_Std  CV_MAE_Mean  CV_RMSE_Mean  Test_R2   Test_MAE      Test_MSE  Test_RMSE  Training_Time_Seconds
+Random Forest    0.207817   0.073246   187.951344    500.967818 0.223051 199.728585 458942.972956 677.453299              16.101222
+      XGBoost    0.169220   0.106986   189.000934    510.152869 0.155094 205.590195 499085.500000 706.459836               1.051839
+
+Best model: Random Forest

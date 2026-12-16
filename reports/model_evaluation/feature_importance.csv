@@ -1,0 +1,604 @@
+Feature,Importance
+Quantity,0.15740053009349458
+Sub-Category_Copiers,0.14168975457683036
+Order Day,0.08061521245022689
+Sub-Category_Machines,0.053924136504644345
+Category_Office Supplies,0.047091189158749665
+Order Month,0.04659335674604205
+Shipping Duration,0.03964666795244643
+Discount,0.03785432293568727
+Order DayOfWeek,0.03440222122179482
+Sub-Category_Furnishings,0.03385868744421975
+Order Year,0.03264555804671773
+State_Indiana,0.022682336837863044
+City_New York City,0.017256465757910015
+City_Seattle,0.016201553563625362
+Category_Furniture,0.01469142175912086
+Order Quarter,0.011668579950892616
+Ship Mode_Second Class,0.010338428516444443
+Segment_Consumer,0.009657634801948
+Sub-Category_Storage,0.009565298220744891
+City_Minneapolis,0.009354557087046462
+Region_East,0.009264229862640604
+State_New York,0.008360120508510536
+Sub-Category_Accessories,0.00825906486302051
+Sub-Category_Binders,0.00790644960482898
+Segment_Home Office,0.006853894840806621
+Ship Mode_First Class,0.006537971468516982
+Segment_Corporate,0.006118769355470733
+State_Washington,0.005927012421752439
+Sub-Category_Tables,0.005449069275470512
+City_San Francisco,0.0053659799332978686
+Region_Central,0.0052620352482201215
+Ship Mode_Standard Class,0.005178084559791352
+Region_West,0.005150067291200278
+Sub-Category_Appliances,0.004675068715248512
+Category_Technology,0.004367639264650045
+Region_South,0.004266899747533536
+State_Virginia,0.003964567679546485
+City_Sacramento,0.003361222665427069
+Sub-Category_Supplies,0.0029664865534840103
+City_Burlington,0.0029009355224077177
+City_North Las Vegas,0.002894751892770631
+City_San Antonio,0.0028081661456502726
+State_California,0.002728226442023428
+Sub-Category_Phones,0.002419864171941603
+City_Los Angeles,0.0023370530127793283
+State_Texas,0.002050926702925004
+Sub-Category_Chairs,0.002036591921027171
+City_Alexandria,0.0019294604770036072
+City_Midland,0.0019133713994813144
+City_Jackson,0.0019117518696325497
+City_Houston,0.0016784214980069974
+City_Detroit,0.0016280913196116676
+State_Georgia,0.0014258563678789275
+State_Missouri,0.0014228598552889222
+City_Columbia,0.0012970954347618663
+State_Ohio,0.0012449118362590692
+State_Tennessee,0.0012203041795760961
+State_Florida,0.0011782733111936614
+Sub-Category_Bookcases,0.0011680456376188294
+State_Pennsylvania,0.0011337373466325975
+City_Roswell,0.000985188173469564
+City_Buffalo,0.0009696750495524372
+City_Philadelphia,0.0009554516951934529
+City_Plainfield,0.0009172232340860054
+State_Michigan,0.0009071065104247135
+Ship Mode_Same Day,0.0008671271751007893
+City_Indianapolis,0.0007201278714483157
+City_Jacksonville,0.0006959839096639858
+State_Wisconsin,0.0006885563988717086
+City_Brentwood,0.0006674056951788164
+State_New Jersey,0.0006532069771592978
+State_Rhode Island,0.0006137147754970894
+City_Columbus,0.0006041898720196328
+City_Denver,0.0005545369870586558
+City_Newark,0.0005488083035732786
+State_Illinois,0.00047938512421881826
+City_San Diego,0.0004713442012141078
+City_Fayetteville,0.0004529037334082353
+State_Maryland,0.00044887276996605365
+State_Delaware,0.00043681803217283634
+City_Springfield,0.00043604404137968436
+City_Arlington,0.0004265969009777493
+City_Omaha,0.00040626726244475753
+State_Massachusetts,0.00037541826158565416
+City_Chicago,0.00035439188677350143
+State_Oklahoma,0.0003505720915631869
+City_Watertown,0.000304474567132715
+City_Phoenix,0.0002828146312243409
+City_Providence,0.0002806746307188896
+State_North Carolina,0.00027934921483468
+City_Richmond,0.0002523514691989632
+City_Aurora,0.00025212974487870686
+Sub-Category_Paper,0.0002494859146171131
+State_Arizona,0.00024271412361944099
+City_Fresno,0.00024270659137675868
+State_Nevada,0.00023603441524195482
+City_Cleveland,0.00022969684747283333
+State_Minnesota,0.00022241745568986722
+City_Gilbert,0.0002205465337821068
+State_Nebraska,0.00021860579358359044
+State_Utah,0.00021850104001742708
+State_Colorado,0.00021766434376536625
+City_Lafayette,0.00020824239172188039
+State_Kentucky,0.00020459282859345448
+City_Long Beach,0.00019321066464974518
+City_Tallahassee,0.00017098664795311763
+City_Henderson,0.0001671317166162231
+State_Louisiana,0.00016136868531896068
+City_Oklahoma City,0.00015147170131752055
+State_Alabama,0.00014260368502227202
+City_Clarksville,0.00014171217120156177
+City_Memphis,0.00013308489933590886
+City_Nashville,0.0001281420237881078
+City_Raleigh,0.00012427188547167042
+City_Chesapeake,0.00012227258928709184
+State_Vermont,0.00011069815117218117
+City_Dallas,0.0001024266508682199
+City_Baltimore,9.19455671030505e-05
+City_Miami,9.080570653877105e-05
+City_Toledo,8.904769094414308e-05
+City_Yonkers,8.600172529884098e-05
+City_Tucson,7.880077335807199e-05
+City_Milwaukee,7.788250685666757e-05
+City_Hampton,7.251294607087836e-05
+City_Atlanta,6.988105709211439e-05
+State_Oregon,6.52071568929573e-05
+City_Westminster,6.444994187881728e-05
+City_Charlotte,6.405924763362204e-05
+City_Lakeville,6.044018519157529e-05
+City_Torrance,5.977212976233227e-05
+State_Connecticut,5.4462349686005393e-05
+City_Wilmington,5.1771687620301305e-05
+City_Rochester,5.131130698755107e-05
+State_Mississippi,4.9523965546701444e-05
+City_Lakewood,4.680347560722148e-05
+State_Arkansas,4.63541378674637e-05
+Sub-Category_Envelopes,4.272419149565771e-05
+City_Des Moines,4.194245463692502e-05
+City_Auburn,3.941548846111805e-05
+State_South Carolina,3.432246248873052e-05
+City_Westland,3.365946072361115e-05
+City_Superior,3.3223468891110635e-05
+City_Fairfield,3.196269776944084e-05
+City_Louisville,3.0538694098338604e-05
+Sub-Category_Art,2.7072592556104676e-05
+Sub-Category_Fasteners,2.7034687475854668e-05
+State_New Hampshire,2.672350138615506e-05
+City_Lancaster,2.6362845756931096e-05
+City_Beverly,2.5729747922482164e-05
+City_Huntsville,2.520486691691021e-05
+City_Norman,2.4930115980832645e-05
+City_Monroe,2.0421620375645796e-05
+City_Riverside,1.9952359209280852e-05
+State_Idaho,1.912100175130158e-05
+City_Anaheim,1.7409809363484066e-05
+City_Johnson City,1.6234991586066245e-05
+City_Maple Grove,1.4969217287126094e-05
+City_Virginia Beach,1.2116766560405232e-05
+City_Tamarac,1.153597961709024e-05
+City_Saint Petersburg,1.0287488095304007e-05
+City_Oakland,9.582426256760316e-06
+City_Concord,9.527483745333462e-06
+City_Pleasant Grove,9.159351633187349e-06
+City_Decatur,8.475438500548082e-06
+City_Medina,8.213862088527178e-06
+City_Tampa,8.154258061616772e-06
+Sub-Category_Labels,8.020441207862179e-06
+City_Inglewood,7.949947150185013e-06
+City_Lawrence,7.718626526618764e-06
+City_Olathe,6.609578259031244e-06
+City_Carrollton,6.111804415445466e-06
+City_Colorado Springs,6.085134275725012e-06
+State_Kansas,5.962326379691313e-06
+City_Wheeling,5.770768809827749e-06
+City_Freeport,5.172928994565042e-06
+City_Marietta,5.098618565827693e-06
+City_Hialeah,5.065383601013153e-06
+City_Dover,4.9132180088489616e-06
+City_Franklin,4.562553117509517e-06
+City_Glendale,4.488303966590952e-06
+City_Hoover,4.378079735146317e-06
+City_Spokane,4.2627192516346305e-06
+City_Redlands,4.1757193919885775e-06
+City_Albuquerque,4.024432303144145e-06
+State_New Mexico,3.2115946507778826e-06
+City_Portland,3.2017923334457545e-06
+City_Austin,3.0269008579777308e-06
+City_Pomona,3.026842148073414e-06
+City_Jonesboro,2.9944519804313157e-06
+City_La Porte,2.8518541285617614e-06
+City_Troy,2.7555185980161568e-06
+City_Newport News,2.42772288196839e-06
+City_Mesa,2.353246930952719e-06
+City_Apple Valley,2.174845281953047e-06
+State_Montana,2.1706397252451737e-06
+City_Kenosha,1.9155252682528833e-06
+City_Dublin,1.8350645924359205e-06
+City_Costa Mesa,1.7123467678860094e-06
+City_Pocatello,1.6633945152099786e-06
+City_Rockford,1.5069317929136998e-06
+City_Fort Worth,1.4629579654832853e-06
+City_Little Rock,1.2929110731575816e-06
+City_Hackensack,1.2320939653696414e-06
+City_Chula Vista,1.1906303421187979e-06
+City_Gastonia,1.1674154376379164e-06
+City_Suffolk,1.1387059757582478e-06
+City_Salem,1.0638284180831554e-06
+City_Saint Cloud,9.633959767466633e-07
+City_Kent,9.018081222964333e-07
+City_Beaumont,8.128662744677202e-07
+City_San Jose,7.710720682019542e-07
+City_Carol Stream,7.210515240326243e-07
+City_Southaven,7.187335692415496e-07
+City_Oceanside,6.888280193517977e-07
+City_Clinton,6.721852705253562e-07
+City_Sioux Falls,6.142742285813395e-07
+City_Sandy Springs,5.993421523484935e-07
+City_Parma,5.392572892729264e-07
+City_Irving,4.6499579076539165e-07
+City_Boynton Beach,4.037627499378915e-07
+State_Iowa,3.845776622708512e-07
+City_Chester,3.791649021092639e-07
+City_Waynesboro,3.777224291731199e-07
+City_Oswego,3.6060575465003177e-07
+City_Bristol,3.5912593874805905e-07
+City_Perth Amboy,3.5235208414204133e-07
+State_South Dakota,3.51806265221973e-07
+City_Cranston,3.460262503714626e-07
+City_Tyler,3.4455319283307033e-07
+City_Roseville,3.1715578073961335e-07
+City_Amarillo,3.035182200048639e-07
+City_Waco,2.8206761651941947e-07
+City_Smyrna,2.1981989345121472e-07
+City_Cincinnati,2.0683549651375133e-07
+City_Trenton,1.7843622059892514e-07
+City_Pembroke Pines,1.3560592464275657e-07
+City_Bloomington,1.2779785750059433e-07
+City_Lakeland,1.1729605659702181e-07
+City_Marion,1.134503368268041e-07
+City_Lowell,1.0871164870995368e-07
+City_Warwick,8.441834683473051e-08
+City_Marlborough,7.575767469468091e-08
+City_Chico,7.257142455450449e-08
+City_Knoxville,5.529705036509845e-08
+City_Macon,4.864070456476991e-08
+City_Sunnyvale,4.08472522441202e-08
+City_Corpus Christi,2.8493213622362918e-08
+City_Grand Rapids,1.599252514806305e-08
+City_Lorain,3.158632201347579e-09
+City_Saint Charles,1.1585740149334765e-09
+City_Thomasville,0.0
+City_Clifton,0.0
+City_Citrus Heights,0.0
+City_Woonsocket,0.0
+City_Taylor,0.0
+City_Garden City,0.0
+City_Coachella,0.0
+City_College Station,0.0
+City_Woodstock,0.0
+City_Twin Falls,0.0
+City_Garland,0.0
+City_Georgetown,0.0
+City_Goldsboro,0.0
+City_Grand Prairie,0.0
+City_West Allis,0.0
+City_West Jordan,0.0
+City_West Palm Beach,0.0
+City_Westfield,0.0
+City_Whittier,0.0
+City_Wichita,0.0
+City_Wilson,0.0
+City_Woodbury,0.0
+City_Woodland,0.0
+City_Utica,0.0
+City_Greensboro,0.0
+City_Greenville,0.0
+City_Greenwood,0.0
+City_Gresham,0.0
+City_Grove City,0.0
+City_Gulfport,0.0
+City_Hagerstown,0.0
+City_Haltom City,0.0
+City_Hamilton,0.0
+City_Harlingen,0.0
+City_Harrisonburg,0.0
+City_Fort Collins,0.0
+City_Fort Lauderdale,0.0
+City_Frankfort,0.0
+City_Fremont,0.0
+City_Frisco,0.0
+City_Hempstead,0.0
+City_Hendersonville,0.0
+City_Hesperia,0.0
+City_Hickory,0.0
+City_Highland Park,0.0
+City_Hillsboro,0.0
+City_Holland,0.0
+City_Hollywood,0.0
+City_Holyoke,0.0
+City_Homestead,0.0
+City_Hot Springs,0.0
+City_Huntington Beach,0.0
+City_Grapevine,0.0
+City_Great Falls,0.0
+City_Greeley,0.0
+City_Green Bay,0.0
+City_Edmonds,0.0
+City_El Cajon,0.0
+City_El Paso,0.0
+City_Elkhart,0.0
+City_Elmhurst,0.0
+City_Elyria,0.0
+City_Encinitas,0.0
+City_Escondido,0.0
+City_Eugene,0.0
+City_Evanston,0.0
+City_Everett,0.0
+City_Fargo,0.0
+City_Farmington,0.0
+City_Florence,0.0
+City_Hattiesburg,0.0
+City_Helena,0.0
+City_Carlsbad,0.0
+City_Laguna Niguel,0.0
+City_Lake Charles,0.0
+City_Independence,0.0
+City_Jamestown,0.0
+City_Jefferson City,0.0
+City_Keller,0.0
+City_Kenner,0.0
+City_Kirkwood,0.0
+City_Kissimmee,0.0
+City_La Crosse,0.0
+City_La Mesa,0.0
+City_La Quinta,0.0
+City_Edinburg,0.0
+City_Edmond,0.0
+City_Lehi,0.0
+City_Leominster,0.0
+City_Lewiston,0.0
+City_Lincoln Park,0.0
+City_Linden,0.0
+City_Broken Arrow,0.0
+City_Broomfield,0.0
+City_Brownsville,0.0
+City_Bryan,0.0
+City_Buffalo Grove,0.0
+City_Bullhead City,0.0
+City_Burbank,0.0
+City_Caldwell,0.0
+City_Camarillo,0.0
+City_Cambridge,0.0
+City_Canton,0.0
+City_Madison,0.0
+City_Malden,0.0
+City_Manchester,0.0
+City_Manhattan,0.0
+City_Mansfield,0.0
+City_Lake Forest,0.0
+City_Lansing,0.0
+City_Laredo,0.0
+City_Las Cruces,0.0
+City_Las Vegas,0.0
+City_Laurel,0.0
+City_Lawton,0.0
+City_Layton,0.0
+City_League City,0.0
+City_Lebanon,0.0
+City_Melbourne,0.0
+City_Mentor,0.0
+City_Meriden,0.0
+City_Meridian,0.0
+City_Mesquite,0.0
+City_Middletown,0.0
+City_Lindenhurst,0.0
+City_Lodi,0.0
+City_Logan,0.0
+City_Longmont,0.0
+City_Longview,0.0
+City_Loveland,0.0
+City_Lubbock,0.0
+City_Boca Raton,0.0
+City_Boise,0.0
+City_Bolingbrook,0.0
+City_Bossier City,0.0
+City_Bowling Green,0.0
+City_Bozeman,0.0
+City_Bridgeton,0.0
+City_Miramar,0.0
+City_Manteca,0.0
+City_Margate,0.0
+City_Marysville,0.0
+City_Mason,0.0
+City_Mcallen,0.0
+City_Medford,0.0
+City_Montebello,0.0
+City_Montgomery,0.0
+City_Moorhead,0.0
+City_Moreno Valley,0.0
+City_Morgan Hill,0.0
+City_Morristown,0.0
+City_Mount Pleasant,0.0
+City_Mount Vernon,0.0
+City_Murfreesboro,0.0
+City_Murray,0.0
+City_Milford,0.0
+City_Bedford,0.0
+City_Belleville,0.0
+City_Bellevue,0.0
+City_Bellingham,0.0
+City_Bethlehem,0.0
+City_New Bedford,0.0
+City_New Brunswick,0.0
+City_New Castle,0.0
+City_New Rochelle,0.0
+City_Niagara Falls,0.0
+City_Noblesville,0.0
+City_Norfolk,0.0
+City_Normal,0.0
+City_North Charleston,0.0
+City_North Miami,0.0
+City_Mishawaka,0.0
+City_Mission Viejo,0.0
+City_Missoula,0.0
+City_Missouri City,0.0
+City_Mobile,0.0
+City_Modesto,0.0
+City_Olympia,0.0
+City_Ontario,0.0
+City_Orange,0.0
+City_Orem,0.0
+City_Orland Park,0.0
+City_Orlando,0.0
+City_Ormond Beach,0.0
+City_Overland Park,0.0
+City_Owensboro,0.0
+City_Oxnard,0.0
+City_Palatine,0.0
+City_Murrieta,0.0
+City_Muskogee,0.0
+City_Naperville,0.0
+City_Nashua,0.0
+City_New Albany,0.0
+City_East Orange,0.0
+City_Cary,0.0
+City_Cedar Hill,0.0
+City_Cedar Rapids,0.0
+City_Champaign,0.0
+City_Chandler,0.0
+City_Chapel Hill,0.0
+City_Charlottesville,0.0
+City_Chattanooga,0.0
+City_Cheyenne,0.0
+City_Tulsa,0.0
+City_East Point,0.0
+City_Eau Claire,0.0
+City_Norwich,0.0
+City_Oak Park,0.0
+City_Odessa,0.0
+City_Plano,0.0
+City_Plantation,0.0
+City_Palm Coast,0.0
+City_Park Ridge,0.0
+City_Parker,0.0
+City_Arlington Heights,0.0
+City_Arvada,0.0
+City_Asheville,0.0
+City_Athens,0.0
+City_Atlantic City,0.0
+City_Avondale,0.0
+City_Bakersfield,0.0
+City_Bangor,0.0
+City_Bayonne,0.0
+City_Baytown,0.0
+City_Eagan,0.0
+City_Rancho Cucamonga,0.0
+City_Rapid City,0.0
+City_Reading,0.0
+City_Redding,0.0
+City_Redmond,0.0
+City_Redondo Beach,0.0
+City_Pasadena,0.0
+City_Pasco,0.0
+City_Passaic,0.0
+City_Paterson,0.0
+City_Pearland,0.0
+City_Pensacola,0.0
+City_Peoria,0.0
+City_Pharr,0.0
+City_Pico Rivera,0.0
+City_Pine Bluff,0.0
+City_Rock Hill,0.0
+City_Rockville,0.0
+City_Rome,0.0
+City_Romeoville,0.0
+City_Round Rock,0.0
+City_Royal Oak,0.0
+City_Saginaw,0.0
+City_Tinley Park,0.0
+City_Pompano Beach,0.0
+City_Port Arthur,0.0
+City_Port Orange,0.0
+City_Port Saint Lucie,0.0
+City_Portage,0.0
+City_Provo,0.0
+City_Pueblo,0.0
+City_Quincy,0.0
+City_Daytona Beach,0.0
+City_Dearborn,0.0
+City_Dearborn Heights,0.0
+City_Deer Park,0.0
+City_Delray Beach,0.0
+City_Deltona,0.0
+City_Des Plaines,0.0
+City_Draper,0.0
+City_Dubuque,0.0
+City_Durham,0.0
+City_Redwood City,0.0
+City_Reno,0.0
+City_Renton,0.0
+City_Revere,0.0
+City_Rio Rancho,0.0
+City_Rochester Hills,0.0
+City_Saint Louis,0.0
+City_Saint Paul,0.0
+City_Saint Peters,0.0
+City_Salinas,0.0
+City_Salt Lake City,0.0
+City_San Angelo,0.0
+City_San Bernardino,0.0
+City_San Clemente,0.0
+City_San Gabriel,0.0
+City_San Luis Obispo,0.0
+City_San Marcos,0.0
+City_San Mateo,0.0
+City_Cuyahoga Falls,0.0
+City_Danbury,0.0
+City_Danville,0.0
+City_Davis,0.0
+City_Sparks,0.0
+State_West Virginia,0.0
+State_Wyoming,0.0
+City_Sanford,0.0
+City_Abilene,0.0
+City_Akron,0.0
+City_Allen,0.0
+City_Allentown,0.0
+City_Altoona,0.0
+City_Andover,0.0
+City_Ann Arbor,0.0
+City_Antioch,0.0
+City_Apopka,0.0
+City_Appleton,0.0
+City_Santa Ana,0.0
+City_Santa Barbara,0.0
+City_Temecula,0.0
+City_Tempe,0.0
+City_Texarkana,0.0
+City_Texas City,0.0
+State_Maine,0.0
+State_North Dakota,0.0
+City_The Colony,0.0
+City_Santa Clara,0.0
+City_Santa Fe,0.0
+City_Santa Maria,0.0
+City_Scottsdale,0.0
+City_Sheboygan,0.0
+City_Shelton,0.0
+City_Sierra Vista,0.0
+City_Skokie,0.0
+City_South Bend,0.0
+City_Vacaville,0.0
+City_Commerce City,0.0
+City_Conroe,0.0
+City_Conway,0.0
+City_Coon Rapids,0.0
+City_Coppell,0.0
+City_Coral Gables,0.0
+City_Coral Springs,0.0
+City_Tigard,0.0
+City_Cottage Grove,0.0
+City_Covington,0.0
+City_Sterling Heights,0.0
+City_Stockton,0.0
+City_Summerville,0.0
+City_Thousand Oaks,0.0
+City_Urbandale,0.0
+State_District of Columbia,0.0
+City_Vallejo,0.0
+City_Vancouver,0.0
+City_Vineland,0.0
+City_Visalia,0.0
+City_Warner Robins,0.0
+City_Thornton,0.0
+City_Washington,0.0
+City_Waterbury,0.0
+City_Waterloo,0.0
+City_Wausau,0.0
+City_York,0.0
+City_Yucaipa,0.0
+City_Yuma,0.0
+City_Clovis,0.0
+City_Tuscaloosa,0.0

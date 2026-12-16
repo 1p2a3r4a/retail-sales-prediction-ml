@@ -1,0 +1,5 @@
+
+Ship Mode,Segment,Category,Sub-Category,Region,State,City,Order Year,Order Month,Order Quarter,Order Day,Order DayOfWeek,Shipping Duration,Discount,Quantity
+Second Class,Consumer,Furniture,Accessories,West,California,Los Angeles,2017,6,2,15,3,3,0.1,2
+Standard Class,Corporate,Technology,Phones,East,New York,New York City,2016,8,3,20,5,4,0.2,3
+First Class,Home Office,Office Supplies,Paper,Central,Texas,Houston,2015,4,2,10,4,2,0.0,5

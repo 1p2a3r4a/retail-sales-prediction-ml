@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch Sales Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Batch Sales Prediction</h1>
+
+    <p>Upload a CSV file containing multiple order records.</p>
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+
+    <h3>CSV File Upload</h3>
+
+    <form action="/batch_predict" method="POST" enctype="multipart/form-data">
+
+        <label>Select CSV File</label>
+
+        <input
+            type="file"
+            name="file"
+            accept=".csv"
+            required
+        >
+
+        <button type="submit">Upload and Predict</button>
+
+    </form>
+
+    <p style="margin-top:20px;">
+        Required columns: Ship Mode, Segment, Category,
+        Sub-Category, Region, State, City, Order Year,
+        Order Month, Order Day, Order DayOfWeek,
+        Shipping Duration, Discount and Quantity.
+    </p>
+
+    <a href="/" class="back-button">Back to Home</a>
+
+</div>
+
+</body>
+</html>

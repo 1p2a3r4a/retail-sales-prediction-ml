@@ -1,0 +1,22 @@
+Column_Name,Data_Type,Non_Null_Count,Missing_Count
+Row ID,int64,9994,0
+Order ID,str,9994,0
+Order Date,str,9994,0
+Ship Date,str,9994,0
+Ship Mode,str,9994,0
+Customer ID,str,9994,0
+Customer Name,str,9994,0
+Segment,str,9994,0
+Country,str,9994,0
+City,str,9994,0
+State,str,9994,0
+Postal Code,int64,9994,0
+Region,str,9994,0
+Product ID,str,9994,0
+Category,str,9994,0
+Sub-Category,str,9994,0
+Product Name,str,9994,0
+Sales,float64,9994,0
+Quantity,int64,9994,0
+Discount,float64,9994,0
+Profit,float64,9994,0

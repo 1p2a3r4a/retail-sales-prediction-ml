@@ -1,0 +1,17 @@
+Feature,Feature_Type
+Ship Mode,Categorical
+Segment,Categorical
+Category,Categorical
+Sub-Category,Categorical
+Region,Categorical
+State,Categorical
+City,Categorical
+Order Year,Numerical
+Order Month,Numerical
+Order Quarter,Numerical
+Order Day,Numerical
+Order DayOfWeek,Numerical
+Shipping Duration,Numerical
+Discount,Numerical
+Quantity,Numerical
+Sales,Target

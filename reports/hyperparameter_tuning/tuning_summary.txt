@@ -1,0 +1,24 @@
+
+RETAIL SALES PREDICTION
+HYPERPARAMETER TUNING SUMMARY
+========================================
+
+Model: Random Forest Regressor
+
+Training Records: 7995
+
+Search Method: RandomizedSearchCV
+Cross Validation: 3-Fold
+Number of Combinations Tested: 8
+
+Best Cross Validation R2:
+0.2618
+
+Best Hyperparameters:
+{'model__n_estimators': 100, 'model__min_samples_split': 5, 'model__min_samples_leaf': 4, 'model__max_features': 0.7, 'model__max_depth': 20}
+
+Training Time:
+148.82 seconds
+
+Saved Model:
+models/tuned_random_forest_pipeline.joblib

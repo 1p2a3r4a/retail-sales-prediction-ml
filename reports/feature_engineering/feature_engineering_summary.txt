@@ -1,0 +1,14 @@
+RETAIL SALES PREDICTION - PHASE 5 SUMMARY
+=======================================================
+
+Original dataset shape: (9994, 16)
+Training samples: 7995
+Testing samples: 1999
+Original input features: 15
+Encoded features: 603
+Train-test ratio: 80:20
+Random state: 42
+Categorical encoding: OneHotEncoder
+Numerical scaling: StandardScaler
+Missing value handling: Median / Most frequent
+Data leakage prevention: Fit on training data only

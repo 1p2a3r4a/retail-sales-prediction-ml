@@ -1,0 +1,53 @@
+RETAIL SALES PREDICTION - EDA SUMMARY
+==================================================
+
+Dataset shape: (9994, 18)
+Total sales: 2297200.86
+Average sales: 229.86
+Median sales: 54.49
+Minimum sales: 0.44
+Maximum sales: 22638.48
+
+YEAR-WISE SALES
+Order Year
+2014    484247.4981
+2015    470532.5090
+2016    609205.5980
+2017    733215.2552
+Name: Sales, dtype: float64
+
+CATEGORY-WISE SALES
+Category
+Technology         836154.0330
+Furniture          741999.7953
+Office Supplies    719047.0320
+Name: Sales, dtype: float64
+
+REGION-WISE SALES
+Region
+West       725457.8245
+East       678781.2400
+Central    501239.8908
+South      391721.9050
+Name: Sales, dtype: float64
+
+SUB-CATEGORY-WISE SALES
+Sub-Category
+Fasteners        3024.2800
+Labels          12486.3120
+Envelopes       16476.4020
+Art             27118.7920
+Supplies        46673.5380
+Paper           78479.2060
+Furnishings     91705.1640
+Appliances     107532.1610
+Bookcases      114879.9963
+Copiers        149528.0300
+Accessories    167380.3180
+Machines       189238.6310
+Binders        203412.7330
+Tables         206965.5320
+Storage        223843.6080
+Chairs         328449.1030
+Phones         330007.0540
+Name: Sales, dtype: float64

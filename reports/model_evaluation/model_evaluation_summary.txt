@@ -1,0 +1,27 @@
+RETAIL SALES PREDICTION - MODEL EVALUATION
+=======================================================
+
+BEST MODEL: RANDOM FOREST
+
+Test R2 Score: 0.2231
+Test MAE: 199.7286
+Test MSE: 458942.9730
+Test RMSE: 677.4533
+
+MODEL COMPARISON
+        Model  CV_R2_Mean  CV_R2_Std  CV_MAE_Mean  CV_RMSE_Mean  Test_R2   Test_MAE      Test_MSE  Test_RMSE  Training_Time_Seconds
+Random Forest    0.207817   0.073246   187.951344    500.967818 0.223051 199.728585 458942.972956 677.453299              16.101222
+      XGBoost    0.169220   0.106986   189.000934    510.152869 0.155094 205.590195 499085.500000 706.459836               1.051839
+
+TOP 10 IMPORTANT FEATURES
+                 Feature  Importance
+                Quantity    0.157401
+    Sub-Category_Copiers    0.141690
+               Order Day    0.080615
+   Sub-Category_Machines    0.053924
+Category_Office Supplies    0.047091
+             Order Month    0.046593
+       Shipping Duration    0.039647
+                Discount    0.037854
+         Order DayOfWeek    0.034402
+Sub-Category_Furnishings    0.033859

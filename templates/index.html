@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retail Sales Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Retail Sales Prediction</h1>
+    <p>Enter order details to estimate sales using Machine Learning.</p>
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+
+    <form action="/predict" method="POST">
+
+        <h3>Order Information</h3>
+
+        <label>Ship Mode</label>
+        <select name="ship_mode" required>
+            <option>Second Class</option>
+            <option>Standard Class</option>
+            <option>First Class</option>
+            <option>Same Day</option>
+        </select>
+
+        <label>Segment</label>
+        <select name="segment" required>
+            <option>Consumer</option>
+            <option>Corporate</option>
+            <option>Home Office</option>
+        </select>
+
+        <label>Category</label>
+        <select name="category" required>
+            <option>Furniture</option>
+            <option>Office Supplies</option>
+            <option>Technology</option>
+        </select>
+
+        <label>Sub-Category</label>
+        <select name="sub_category" required>
+            <option>Accessories</option>
+            <option>Appliances</option>
+            <option>Art</option>
+            <option>Binders</option>
+            <option>Bookcases</option>
+            <option>Chairs</option>
+            <option>Copiers</option>
+            <option>Envelopes</option>
+            <option>Fasteners</option>
+            <option>Furnishings</option>
+            <option>Labels</option>
+            <option>Machines</option>
+            <option>Paper</option>
+            <option>Phones</option>
+            <option>Storage</option>
+            <option>Supplies</option>
+            <option>Tables</option>
+        </select>
+
+        <label>Region</label>
+        <select name="region" required>
+            <option>West</option>
+            <option>East</option>
+            <option>Central</option>
+            <option>South</option>
+        </select>
+
+        <label>State</label>
+        <input type="text" name="state" placeholder="Example: California" required>
+
+        <label>City</label>
+        <input type="text" name="city" placeholder="Example: Los Angeles" required>
+
+        <h3>Date Information</h3>
+
+        <label>Order Year</label>
+        <input type="number" name="order_year" min="2014" max="2017" value="2017" required>
+
+        <label>Order Month</label>
+        <input type="number" name="order_month" min="1" max="12" value="6" required>
+
+        <label>Order Day</label>
+        <input type="number" name="order_day" min="1" max="31" value="15" required>
+
+        <label>Order Day of Week (Monday=0, Sunday=6)</label>
+        <input type="number" name="day_of_week" min="0" max="6" value="3" required>
+
+        <h3>Sales Information</h3>
+
+        <label>Shipping Duration (days)</label>
+        <input type="number" name="shipping_duration" min="0" max="7" value="3" required>
+
+        <label>Discount (0 to 1)</label>
+        <input type="number" name="discount" min="0" max="1" step="0.01" value="0.1" required>
+
+        <label>Quantity</label>
+        <input type="number" name="quantity" min="1" value="2" required>
+
+        <button type="submit">Predict Sales</button>
+
+    </form>
+    <a href="/batch" class="back-button">
+    Batch Prediction (CSV Upload)
+    </a>
+    <a href="/dashboard" class="back-button">
+    Sales Dashboard
+    </a>
+
+    <a href="/about" class="back-button">
+        About Project
+    </a>
+</div>
+
+</body>
+</html>

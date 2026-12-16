@@ -1,0 +1,40 @@
+
+RETAIL SALES PREDICTION
+PHASE 3: PREPROCESSING SUMMARY
+
+Original Rows: 9994
+Final Rows: 9994
+
+Original Columns: 27
+Modeling Columns: 16
+
+Duplicate Rows Found: 0
+
+Missing Values Remaining: 0
+
+Categorical Features: 7
+Numerical Features: 8
+
+Target Variable: Sales
+
+Date Format: MM/DD/YYYY
+
+Temporal Features:
+- Order Year
+- Order Month
+- Order Quarter
+- Order Day
+- Order DayOfWeek
+- Shipping Duration
+
+Missing Value Strategy:
+- Numerical: Median
+- Categorical: Mode
+- Target: No imputation
+
+Outlier Strategy:
+- IQR-based detection
+- No automatic capping of target Sales
+
+Output File:
+dataset/processed_superstore_sales.csv

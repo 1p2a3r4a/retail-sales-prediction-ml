@@ -1,0 +1,31 @@
+
+RETAIL SALES PREDICTION
+FEATURE IMPORTANCE ANALYSIS
+========================================
+
+Selected Model: Original Random Forest
+
+Total Encoded Features: 603
+
+Top 15 Important Features:
+                 Feature  Importance
+                Quantity    0.157401
+    Sub-Category_Copiers    0.141690
+               Order Day    0.080615
+   Sub-Category_Machines    0.053924
+Category_Office Supplies    0.047091
+             Order Month    0.046593
+       Shipping Duration    0.039647
+                Discount    0.037854
+         Order DayOfWeek    0.034402
+Sub-Category_Furnishings    0.033859
+              Order Year    0.032646
+           State_Indiana    0.022682
+      City_New York City    0.017256
+            City_Seattle    0.016202
+      Category_Furniture    0.014691
+
+Note:
+Feature importance represents the model's relative
+contribution of features to its tree-based predictions.
+It does not prove causation.
