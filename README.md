@@ -215,3 +215,26 @@ http://127.0.0.1:5000
 ## Project Type
 
 Machine Learning | Regression | Data Science | Flask Web Application
+
+## Application Screenshots
+
+### 1. Home Page
+![Home Page](reports/screenshots/01_home_page.png)
+
+### 2. Single Sales Prediction
+![Single Prediction](reports/screenshots/02_single_prediction.png)
+
+### 3. Batch CSV Upload
+![Batch Upload](reports/screenshots/03_batch_upload.png)
+
+### 4. Batch Prediction Results
+![Batch Results](reports/screenshots/04_batch_results.png)
+
+### 5. Sales Prediction Dashboard
+![Dashboard](reports/screenshots/05_dashboard.png)
+
+### 6. Additional Batch Prediction Results
+![Additional Batch Results](reports/screenshots/06_batch_results_extra.png)
+
+### 7. About This Project
+![About Project](reports/screenshots/07_about.png)
